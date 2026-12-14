@@ -2,7 +2,7 @@
 
 Dashboard en Tableau sobre el desempeño comercial de 8,500 ventas de propiedades.
 
-**[Ver dashboard en Tableau Public](PEGA_AQUI_TU_ENLACE)**
+**[Ver dashboard en Tableau Public](https://public.tableau.com/views/ProyectoInmobiliario/OverviewEjecutivo?:language=es-ES&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
 ![Overview ejecutivo](img/overview.png)
 
