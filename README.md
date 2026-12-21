@@ -35,6 +35,7 @@ Modelo de una tabla de hechos (ventas) y dos dimensiones (clientes y propiedades
 - Los clientes del segmento "Primera vez" aportan el **63%** de los ingresos; "Alto patrimonio", el 13%.
 - Casa, Comercial y Departamento aportan entre **31% y 37%** cada uno.
 - Comercial vende una quinta parte de las unidades de Departamento, con un ticket **5 veces mayor**.
+- En promedio, entre 8% y 10% de los clientes de las cohortes de 2023 vuelve a comprar en cada uno de los 12 meses siguientes, sin una caída marcada con el tiempo.
 
 ## Contenido del dashboard
 1. **Overview ejecutivo:** indicadores, comparación mensual y ciudades.
