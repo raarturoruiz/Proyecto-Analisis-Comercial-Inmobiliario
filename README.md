@@ -4,7 +4,7 @@ Dashboard en Tableau sobre el desempeño comercial de 8,500 ventas de propiedade
 
 **[Ver dashboard en Tableau Public](https://public.tableau.com/views/ProyectoInmobiliario/OverviewEjecutivo?:language=es-ES&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
-![Overview ejecutivo](img/overview.png)
+![Overview ejecutivo](Img/Overview.png)
 
 ## Preguntas de negocio
 - ¿Cómo evolucionaron los ingresos entre 2023 y 2024?
@@ -39,10 +39,10 @@ Modelo de una tabla de hechos (ventas) y dos dimensiones (clientes y propiedades
 ## Contenido del dashboard
 1. **Overview ejecutivo:** indicadores, comparación mensual y ciudades.
 2. **Análisis comercial:** tipo de propiedad, canal y segmento.
-3. **Análisis de cohortes:** ventas según el mes de primera compra.
+3. **Análisis de cohortes:** porcentaje de retención de clientes según el mes de primera compra.
 
-![Análisis comercial](img/comercial.png)
-![Análisis de cohortes](img/cohortes.png)
+![Análisis comercial](Img/Comercial.png)
+![Análisis de cohortes](Img/Cohortes.png)
 
 ## Herramientas
 Tableau: campos calculados, expresiones LOD, análisis de cohortes y dashboards.
